@@ -1,0 +1,50 @@
+.get{
+    background-color: #5b7e71;
+    padding: 30px 30px;
+    text-align: right;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    position: sticky;
+    top: 0;
+}
+.Share{
+    background-color: #97a39f;
+    padding: 30px 30px;
+    text-align: right;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    position: sticky;
+    top: 0;
+}
+.Customize{
+    background-color: #000000;
+    padding: 30px 30px;
+    text-align: right;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    position: sticky;
+    top: 0;
+}
+.FAQ{
+    background-color: #00ffaa;
+    padding: 30px 30px ;
+    text-align: right;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    position: sticky;
+    top: 0;
+}
+special-button{
+    background-color: red;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+}
+Floating{
+    margin: 300px;
+    background-color: #0f172a;
+}
